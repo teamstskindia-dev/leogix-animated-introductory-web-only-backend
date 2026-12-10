@@ -40,10 +40,10 @@ export const PRODUCTS: Product[] = [
 
 export const CONTENT = {
   hero: {
-    eyebrow: "One family of AI products",
-    title: ["Real intelligence.", "Not artificial."],
+    eyebrow: "One family of RI products",
+    title: ["Real Intelligence.", "Not artificial."],
     subtitle:
-      "Leogix is an ecosystem of AI products that think, learn and work together, starting with Sales, Ask and Support.",
+      "Leogix is an ecosystem of RI products that think, learn and work together, starting with Sales, Ask and Support.",
   },
   core: {
     name: "Leogix Core",
@@ -65,7 +65,7 @@ export const CONTENT = {
   trust: [
     { title: "Your data stays yours", text: "Leogix never sells your data, and you decide what’s kept." },
     { title: "Private by design", text: "Each business’s information is kept separate and protected." },
-    { title: "Honest AI", text: "Always says it’s AI, and hands over to a person when needed." },
+    { title: "Honest RI", text: "Always says it’s RI, and hands over to a person when needed." },
     { title: "Always improving safely", text: "Every update is tested before it reaches you." },
   ],
 };
